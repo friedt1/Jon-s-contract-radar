@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:04:22.046267+00:00",
+  "updated": "2026-12-08T16:47:25.268328+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -28,7 +28,7 @@
       "state": "notice_format_confirmed_terms_review_required",
       "listing_retrieved": true,
       "individual_notice_retrieved": true,
-      "individual_records_discovered": 2,
+      "individual_records_discovered": 3,
       "individual_samples_attempted": 1,
       "individual_samples_confirmed": 1,
       "additional_sample_notice_urls_confirmed": [],
@@ -375,7 +375,7 @@
     {
       "name": "City of Corning",
       "official_entrypoint": "https://cityofcorningny.gov/index.asp?SEC=07CB95A9-0A8E-4D9D-B22C-7B8C866B36E5",
-      "state": "listing_reachable_adapter_required",
+      "state": "official_page_reachable_no_procurement_evidence",
       "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -1083,7 +1083,7 @@
     {
       "name": "New York State DOT Region 9",
       "official_entrypoint": "https://www.dot.ny.gov/regional-offices/region9/projects",
-      "state": "listing_robots_blocked",
+      "state": "listing_robots_policy_unavailable",
       "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
