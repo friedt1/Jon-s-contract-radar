@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:00:33.716469+00:00",
+  "updated": "2026-12-10T20:57:04.335222+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -113,8 +113,8 @@
     {
       "name": "Allegany County",
       "official_entrypoint": "https://www.alleganyco.gov/departments/public-works/bids-awards/",
-      "state": "listing_reachable_adapter_required",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -128,17 +128,45 @@
     {
       "name": "Livingston County",
       "official_entrypoint": "https://www.livingstoncountyny.gov/Bids.aspx",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
-      "individual_notice_retrieved": false,
-      "individual_records_discovered": 0,
-      "individual_samples_attempted": 0,
-      "individual_samples_confirmed": 0,
+      "state": "notice_format_confirmed_terms_review_required",
+      "listing_retrieved": true,
+      "individual_notice_retrieved": true,
+      "individual_records_discovered": 3,
+      "individual_samples_attempted": 1,
+      "individual_samples_confirmed": 1,
       "additional_sample_notice_urls_confirmed": [],
       "individual_sample_failures": [],
       "activation_gate": "Official county CivicPlus bid listings exist, but county also directs vendors to BidNet. Verify robots and publisher terms, same-host individual bidID extraction, and current listing completeness before activation.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "listing_scope_evidence": "isolated_listing_cards_unverified",
+      "listing_relevant_count": 0,
+      "listing_relevant_by_temporal_evidence": {
+        "future_or_today_unverified": 0,
+        "deadline_unknown": 0,
+        "closed_or_elapsed": 0,
+        "conflicting_evidence": 0
+      },
+      "listing_relevant_examples": [],
+      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=364",
+      "sample_notice_listing_title": "Construction and Maintenance Materials and Services",
+      "sample_notice_listing_scope_category": "not_identified",
+      "sample_notice_scope_evidence": "listing_card_unverified",
+      "sample_notice_detail_scope_category": "not_identified",
+      "sample_notice_detail_scope_evidence": "individual_notice_labelled_fields_unverified",
+      "sample_notice_detail_scope_basis": "individual_notice_description",
+      "sample_notice_listing_detail_scope_disagreement": false,
+      "sample_notice_status": "open",
+      "sample_notice_detail_status": "open",
+      "sample_notice_listing_status": "open",
+      "sample_notice_status_conflict": false,
+      "sample_notice_status_source": "individual_notice",
+      "sample_notice_unparseable_detail_closing": false,
+      "sample_notice_deadline_source": "individual_notice",
+      "sample_notice_deadline": "2027-01-27",
+      "sample_notice_deadline_time": "10:30 AM",
+      "sample_notice_deadline_conflict": false,
+      "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
     {
       "name": "Wayne County",
@@ -158,8 +186,8 @@
     {
       "name": "Wyoming County",
       "official_entrypoint": "https://www.wyomingcountyny.gov/Bids.aspx",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "listing_reachable_no_open_bids",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -168,7 +196,16 @@
       "individual_sample_failures": [],
       "activation_gate": "Official county CivicPlus bid listings confirmed. Verify robots, terms, and individual bidID extraction before activation; currently listed food/janitorial RFQ is unrelated to tree work.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "listing_scope_evidence": "isolated_listing_cards_unverified",
+      "listing_relevant_count": 0,
+      "listing_relevant_by_temporal_evidence": {
+        "future_or_today_unverified": 0,
+        "deadline_unknown": 0,
+        "closed_or_elapsed": 0,
+        "conflicting_evidence": 0
+      },
+      "listing_relevant_examples": []
     },
     {
       "name": "Bradford County PA",
@@ -458,8 +495,8 @@
     {
       "name": "Village of Bath",
       "official_entrypoint": "https://villageofbathny.gov/",
-      "state": "official_page_reachable_no_procurement_evidence",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -491,8 +528,8 @@
     {
       "name": "City of Geneva",
       "official_entrypoint": "https://cityofgenevany.gov/Bids.aspx",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "listing_reachable_no_open_bids",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -501,7 +538,16 @@
       "individual_sample_failures": [],
       "activation_gate": "Official City of Geneva CivicPlus Bid Postings page observed 2026-10-30 with no open postings. Stage only: review robots/publisher terms and verify future individual bidID detail extraction, status, closing dates, and Elmira drive time before direct activation. A no-open message is not proof of complete procurement coverage.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "listing_scope_evidence": "isolated_listing_cards_unverified",
+      "listing_relevant_count": 0,
+      "listing_relevant_by_temporal_evidence": {
+        "future_or_today_unverified": 0,
+        "deadline_unknown": 0,
+        "closed_or_elapsed": 0,
+        "conflicting_evidence": 0
+      },
+      "listing_relevant_examples": []
     },
     {
       "name": "City of Cortland",
@@ -741,8 +787,8 @@
     {
       "name": "Williamsport City",
       "official_entrypoint": "https://cityofwilliamsport.org/news/document-category/request-for-proposal/",
-      "state": "listing_reachable_adapter_required",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1207,7 +1253,7 @@
     {
       "name": "UPMC Williamsport",
       "official_entrypoint": "https://www.upmc.com/about/supply-chain/inquiries/registration-non-mwdbe",
-      "state": "listing_fetch_error",
+      "state": "listing_robots_policy_unavailable",
       "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -1217,8 +1263,7 @@
       "individual_sample_failures": [],
       "activation_gate": "Official UPMC supplier registration route is available for prospective non-MWDBE suppliers; sourcing invitations/contract notices are not anonymously published here. Require authorized supplier onboarding or a permitted per-notice feed, robots/terms review, individual scope/deadline/status and verified Williamsport-area worksite before activation. Do not assume Pittsburgh-based or systemwide sourcing opportunities are within 2 hours of Elmira.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false,
-      "error_type": "RemoteDisconnected"
+      "direct_monitoring_activated": false
     },
     {
       "name": "Corning Incorporated",
@@ -1300,8 +1345,8 @@
     {
       "name": "CBRE regional property management",
       "official_entrypoint": "https://www.cbre.com/about-us/supply-chain/suppliers-supply-chain-technologies-and-registration",
-      "state": "official_supplier_or_contact_gateway_access_required",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1310,8 +1355,7 @@
       "individual_sample_failures": [],
       "activation_gate": "Official CBRE supplier information says mySource supports RFPs and supplier onboarding is invitation/approval-based. Do not crawl authenticated supplier systems or count this page as live monitoring. Obtain CBRE-approved supplier access or a permitted public per-notice feed and independently verify Elmira/northern-PA worksite, scope, deadline and status.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false,
-      "section_note": "Official supplier/contact gateway, not a verified public individual-solicitation feed; vendor authorization or a separate permitted listing is required"
+      "direct_monitoring_activated": false
     },
     {
       "name": "JLL regional property management",
