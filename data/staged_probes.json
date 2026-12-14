@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:58:49.280581+00:00",
+  "updated": "2026-12-14T22:44:04.269184+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -135,8 +135,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=362",
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=363"
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=365",
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=362"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official county CivicPlus bid listings exist, but county also directs vendors to BidNet. Verify robots and publisher terms, same-host individual bidID extraction, and current listing completeness before activation.",
@@ -151,8 +151,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=365",
-      "sample_notice_listing_title": "EOC Generator Replacement",
+      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=364",
+      "sample_notice_listing_title": "Construction and Maintenance Materials and Services",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
@@ -166,8 +166,8 @@
       "sample_notice_status_source": "individual_notice",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2027-01-26",
-      "sample_notice_deadline_time": "11:00 AM",
+      "sample_notice_deadline": "2027-01-27",
+      "sample_notice_deadline_time": "10:30 AM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
@@ -757,8 +757,8 @@
     {
       "name": "Towanda Borough",
       "official_entrypoint": "https://towandaborough.org/public-announcements/",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
