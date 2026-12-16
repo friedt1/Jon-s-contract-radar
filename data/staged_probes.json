@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:44:04.269184+00:00",
+  "updated": "2026-12-16T01:15:50.967606+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -135,8 +135,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=365",
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=362"
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=363",
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=364"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official county CivicPlus bid listings exist, but county also directs vendors to BidNet. Verify robots and publisher terms, same-host individual bidID extraction, and current listing completeness before activation.",
@@ -151,8 +151,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=364",
-      "sample_notice_listing_title": "Construction and Maintenance Materials and Services",
+      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=362",
+      "sample_notice_listing_title": "Highway Aggregate Construction Materials",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
@@ -167,7 +167,7 @@
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
       "sample_notice_deadline": "2027-01-27",
-      "sample_notice_deadline_time": "10:30 AM",
+      "sample_notice_deadline_time": "9:00 AM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
@@ -1284,8 +1284,8 @@
     {
       "name": "UPMC Williamsport",
       "official_entrypoint": "https://www.upmc.com/about/supply-chain/inquiries/registration-non-mwdbe",
-      "state": "official_supplier_or_contact_gateway_access_required",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1294,8 +1294,7 @@
       "individual_sample_failures": [],
       "activation_gate": "Official UPMC supplier registration route is available for prospective non-MWDBE suppliers; sourcing invitations/contract notices are not anonymously published here. Require authorized supplier onboarding or a permitted per-notice feed, robots/terms review, individual scope/deadline/status and verified Williamsport-area worksite before activation. Do not assume Pittsburgh-based or systemwide sourcing opportunities are within 2 hours of Elmira.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false,
-      "section_note": "Official supplier/contact gateway, not a verified public individual-solicitation feed; vendor authorization or a separate permitted listing is required"
+      "direct_monitoring_activated": false
     },
     {
       "name": "Corning Incorporated",
