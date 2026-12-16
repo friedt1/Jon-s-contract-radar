@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:15:50.967606+00:00",
+  "updated": "2026-12-16T16:00:44.792050+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -461,7 +461,7 @@
       "sample_notice_deadline": "2026-12-16",
       "sample_notice_deadline_time": "10:30 AM",
       "sample_notice_deadline_conflict": false,
-      "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
+      "sample_notice_temporal_evidence": "deadline_passed"
     },
     {
       "name": "Town of Vestal",
@@ -1284,7 +1284,7 @@
     {
       "name": "UPMC Williamsport",
       "official_entrypoint": "https://www.upmc.com/about/supply-chain/inquiries/registration-non-mwdbe",
-      "state": "listing_robots_policy_unavailable",
+      "state": "listing_fetch_error",
       "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -1294,7 +1294,8 @@
       "individual_sample_failures": [],
       "activation_gate": "Official UPMC supplier registration route is available for prospective non-MWDBE suppliers; sourcing invitations/contract notices are not anonymously published here. Require authorized supplier onboarding or a permitted per-notice feed, robots/terms review, individual scope/deadline/status and verified Williamsport-area worksite before activation. Do not assume Pittsburgh-based or systemwide sourcing opportunities are within 2 hours of Elmira.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "error_type": "RemoteDisconnected"
     },
     {
       "name": "Corning Incorporated",
