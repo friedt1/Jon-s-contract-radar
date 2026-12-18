@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:43:29.386039+00:00",
+  "updated": "2026-12-18T11:23:03.432387+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -32,8 +32,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=288",
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=289"
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=286",
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=288"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official CivicPlus listing confirmed; verify robots policy and live bidID detail extraction before activation.",
@@ -48,8 +48,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=286",
-      "sample_notice_listing_title": "Request for Applications - Tourism Grant Program",
+      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=287",
+      "sample_notice_listing_title": "Cortland County Courthouse Spray Foam Project - Bid Results",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
@@ -63,8 +63,8 @@
       "sample_notice_status_source": "individual_notice",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2027-01-07",
-      "sample_notice_deadline_time": "2:30 PM",
+      "sample_notice_deadline": "2026-12-31",
+      "sample_notice_deadline_time": "11:59 PM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
@@ -116,8 +116,8 @@
     {
       "name": "Allegany County",
       "official_entrypoint": "https://www.alleganyco.gov/departments/public-works/bids-awards/",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "listing_reachable_adapter_required",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -138,8 +138,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=362",
-        "https://www.livingstoncountyny.gov/bids.aspx?bidID=363"
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=365",
+        "https://www.livingstoncountyny.gov/bids.aspx?bidID=362"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official county CivicPlus bid listings exist, but county also directs vendors to BidNet. Verify robots and publisher terms, same-host individual bidID extraction, and current listing completeness before activation.",
@@ -154,8 +154,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=365",
-      "sample_notice_listing_title": "EOC Generator Replacement",
+      "sample_notice_url": "https://www.livingstoncountyny.gov/bids.aspx?bidID=364",
+      "sample_notice_listing_title": "Construction and Maintenance Materials and Services",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
@@ -169,8 +169,8 @@
       "sample_notice_status_source": "individual_notice",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2027-01-26",
-      "sample_notice_deadline_time": "11:00 AM",
+      "sample_notice_deadline": "2027-01-27",
+      "sample_notice_deadline_time": "10:30 AM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
@@ -429,7 +429,7 @@
       "state": "notice_format_confirmed_terms_review_required",
       "listing_retrieved": true,
       "individual_notice_retrieved": true,
-      "individual_records_discovered": 2,
+      "individual_records_discovered": 3,
       "individual_samples_attempted": 1,
       "individual_samples_confirmed": 1,
       "additional_sample_notice_urls_confirmed": [],
@@ -446,25 +446,25 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/444/90",
-      "sample_notice_listing_title": "RFQ: Preliminary Engineering Report",
+      "sample_notice_url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/446/90",
+      "sample_notice_listing_title": "RFQ: Open Doors, Safe Spaces: Housing Stabilization Case Management",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "unknown",
       "sample_notice_detail_scope_evidence": "not_extracted",
       "sample_notice_detail_scope_basis": "unknown",
       "sample_notice_listing_detail_scope_disagreement": false,
-      "sample_notice_status": "closed",
+      "sample_notice_status": "unknown",
       "sample_notice_detail_status": "unknown",
-      "sample_notice_listing_status": "closed",
+      "sample_notice_listing_status": "open",
       "sample_notice_status_conflict": false,
       "sample_notice_status_source": "listing_unverified",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2026-12-16",
+      "sample_notice_deadline": "2027-01-06",
       "sample_notice_deadline_time": "10:30 AM",
       "sample_notice_deadline_conflict": false,
-      "sample_notice_temporal_evidence": "closed_or_awarded"
+      "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
     {
       "name": "Town of Vestal",
@@ -529,8 +529,8 @@
     {
       "name": "Village of Bath",
       "official_entrypoint": "https://villageofbathny.gov/",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -610,7 +610,7 @@
     {
       "name": "Village of Penn Yan",
       "official_entrypoint": "https://www.villageofpennyan.gov/meetings.html",
-      "state": "listing_robots_policy_unavailable",
+      "state": "listing_access_challenge",
       "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -806,7 +806,7 @@
     {
       "name": "Troy Borough",
       "official_entrypoint": "https://troyborough.com/officials.php",
-      "state": "official_page_reachable_no_procurement_evidence",
+      "state": "listing_reachable_adapter_required",
       "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -821,8 +821,8 @@
     {
       "name": "Williamsport City",
       "official_entrypoint": "https://cityofwilliamsport.org/news/document-category/request-for-proposal/",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "listing_reachable_adapter_required",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1132,8 +1132,8 @@
     {
       "name": "PennDOT District 4",
       "official_entrypoint": "https://www.ecmssyst.penndot.pa.gov/ECMS/",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1303,8 +1303,8 @@
     {
       "name": "Corning Incorporated",
       "official_entrypoint": "https://www.corning.com/worldwide/en/sustainability/processes/supply-chain-social-responsibility/supplier-responsibility.html",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1381,8 +1381,8 @@
     {
       "name": "CBRE regional property management",
       "official_entrypoint": "https://www.cbre.com/about-us/supply-chain/suppliers-supply-chain-technologies-and-registration",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_supplier_or_contact_gateway_access_required",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1391,7 +1391,8 @@
       "individual_sample_failures": [],
       "activation_gate": "Official CBRE supplier information says mySource supports RFPs and supplier onboarding is invitation/approval-based. Do not crawl authenticated supplier systems or count this page as live monitoring. Obtain CBRE-approved supplier access or a permitted public per-notice feed and independently verify Elmira/northern-PA worksite, scope, deadline and status.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "section_note": "Official supplier/contact gateway, not a verified public individual-solicitation feed; vendor authorization or a separate permitted listing is required"
     },
     {
       "name": "JLL regional property management",
