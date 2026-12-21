@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:52:44.932569+00:00",
+  "updated": "2026-12-21T13:02:32.498939+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -32,8 +32,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=289",
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=287"
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=288",
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=289"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official CivicPlus listing confirmed; verify robots policy and live bidID detail extraction before activation.",
@@ -48,13 +48,13 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=288",
-      "sample_notice_listing_title": "Mini-Grant Funding To Address Tobacco Health Inequities Through Partnerships",
+      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=286",
+      "sample_notice_listing_title": "Request for Applications - Tourism Grant Program",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
       "sample_notice_detail_scope_evidence": "individual_notice_labelled_fields_unverified",
-      "sample_notice_detail_scope_basis": "individual_notice_title",
+      "sample_notice_detail_scope_basis": "individual_notice_description",
       "sample_notice_listing_detail_scope_disagreement": false,
       "sample_notice_status": "open",
       "sample_notice_detail_status": "open",
@@ -63,7 +63,7 @@
       "sample_notice_status_source": "individual_notice",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2027-01-04",
+      "sample_notice_deadline": "2027-01-07",
       "sample_notice_deadline_time": "2:30 PM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
@@ -404,30 +404,14 @@
     {
       "name": "City of Binghamton",
       "official_entrypoint": "https://www.binghamton-ny.gov/government/departments/purchasing/bids-rfps",
-      "state": "individual_notice_access_forbidden",
+      "state": "notice_format_confirmed_terms_review_required",
       "listing_retrieved": true,
-      "individual_notice_retrieved": false,
+      "individual_notice_retrieved": true,
       "individual_records_discovered": 3,
-      "individual_samples_attempted": 3,
-      "individual_samples_confirmed": 0,
+      "individual_samples_attempted": 1,
+      "individual_samples_confirmed": 1,
       "additional_sample_notice_urls_confirmed": [],
-      "individual_sample_failures": [
-        {
-          "url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/446/90",
-          "state": "individual_notice_access_forbidden",
-          "http_status": 403
-        },
-        {
-          "url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/444/90",
-          "state": "individual_notice_access_forbidden",
-          "http_status": 403
-        },
-        {
-          "url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/436/90",
-          "state": "individual_notice_access_forbidden",
-          "http_status": 403
-        }
-      ],
+      "individual_sample_failures": [],
       "activation_gate": "Official city purchasing Bids & RFPs index and same-host individual /Home/Components/RFP/RFP/{id}/90 notices confirmed. Granicus adapter, robots/terms permission, live extraction, deadlines and status checks required before direct activation; historical Open labels may remain stale.",
       "terms_review": "required; robots allowance alone is not authorization",
       "direct_monitoring_activated": false,
@@ -439,7 +423,26 @@
         "closed_or_elapsed": 0,
         "conflicting_evidence": 0
       },
-      "listing_relevant_examples": []
+      "listing_relevant_examples": [],
+      "sample_notice_url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/446/90",
+      "sample_notice_listing_title": "RFQ: Open Doors, Safe Spaces: Housing Stabilization Case Management",
+      "sample_notice_listing_scope_category": "not_identified",
+      "sample_notice_scope_evidence": "listing_card_unverified",
+      "sample_notice_detail_scope_category": "unknown",
+      "sample_notice_detail_scope_evidence": "not_extracted",
+      "sample_notice_detail_scope_basis": "unknown",
+      "sample_notice_listing_detail_scope_disagreement": false,
+      "sample_notice_status": "unknown",
+      "sample_notice_detail_status": "unknown",
+      "sample_notice_listing_status": "open",
+      "sample_notice_status_conflict": false,
+      "sample_notice_status_source": "listing_unverified",
+      "sample_notice_unparseable_detail_closing": false,
+      "sample_notice_deadline_source": "individual_notice",
+      "sample_notice_deadline": "2027-01-06",
+      "sample_notice_deadline_time": "10:30 AM",
+      "sample_notice_deadline_conflict": false,
+      "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
     {
       "name": "Town of Vestal",
@@ -781,7 +784,7 @@
     {
       "name": "Troy Borough",
       "official_entrypoint": "https://troyborough.com/officials.php",
-      "state": "official_page_reachable_no_procurement_evidence",
+      "state": "listing_reachable_adapter_required",
       "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -1262,7 +1265,7 @@
     {
       "name": "UPMC Williamsport",
       "official_entrypoint": "https://www.upmc.com/about/supply-chain/inquiries/registration-non-mwdbe",
-      "state": "listing_robots_policy_unavailable",
+      "state": "listing_fetch_error",
       "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
@@ -1272,13 +1275,14 @@
       "individual_sample_failures": [],
       "activation_gate": "Official UPMC supplier registration route is available for prospective non-MWDBE suppliers; sourcing invitations/contract notices are not anonymously published here. Require authorized supplier onboarding or a permitted per-notice feed, robots/terms review, individual scope/deadline/status and verified Williamsport-area worksite before activation. Do not assume Pittsburgh-based or systemwide sourcing opportunities are within 2 hours of Elmira.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false
+      "direct_monitoring_activated": false,
+      "error_type": "RemoteDisconnected"
     },
     {
       "name": "Corning Incorporated",
       "official_entrypoint": "https://www.corning.com/worldwide/en/sustainability/processes/supply-chain-social-responsibility/supplier-responsibility.html",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
