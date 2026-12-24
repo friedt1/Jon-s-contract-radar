@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:22:32.421269+00:00",
+  "updated": "2026-12-24T12:31:17.771457+00:00",
   "configured_targets": 102,
   "staged_entrypoints": 84,
   "safe_staged_entrypoints": 84,
@@ -32,8 +32,8 @@
       "individual_samples_attempted": 3,
       "individual_samples_confirmed": 3,
       "additional_sample_notice_urls_confirmed": [
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=287",
-        "https://www.cortlandcountyny.gov/bids.aspx?bidID=290"
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=288",
+        "https://www.cortlandcountyny.gov/bids.aspx?bidID=289"
       ],
       "individual_sample_failures": [],
       "activation_gate": "Official CivicPlus listing confirmed; verify robots policy and live bidID detail extraction before activation.",
@@ -48,8 +48,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=289",
-      "sample_notice_listing_title": "RFP - Maybury Road Bank Stabilization - Soldier Pile and Lagging Wall",
+      "sample_notice_url": "https://www.cortlandcountyny.gov/bids.aspx?bidID=286",
+      "sample_notice_listing_title": "Request for Applications - Tourism Grant Program",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "not_identified",
@@ -64,7 +64,7 @@
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
       "sample_notice_deadline": "2027-01-07",
-      "sample_notice_deadline_time": "2:00 PM",
+      "sample_notice_deadline_time": "2:30 PM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
     },
@@ -407,10 +407,13 @@
       "state": "notice_format_confirmed_terms_review_required",
       "listing_retrieved": true,
       "individual_notice_retrieved": true,
-      "individual_records_discovered": 3,
-      "individual_samples_attempted": 1,
-      "individual_samples_confirmed": 1,
-      "additional_sample_notice_urls_confirmed": [],
+      "individual_records_discovered": 4,
+      "individual_samples_attempted": 3,
+      "individual_samples_confirmed": 3,
+      "additional_sample_notice_urls_confirmed": [
+        "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/446/90",
+        "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/444/90"
+      ],
       "individual_sample_failures": [],
       "activation_gate": "Official city purchasing Bids & RFPs index and same-host individual /Home/Components/RFP/RFP/{id}/90 notices confirmed. Granicus adapter, robots/terms permission, live extraction, deadlines and status checks required before direct activation; historical Open labels may remain stale.",
       "terms_review": "required; robots allowance alone is not authorization",
@@ -424,8 +427,8 @@
         "conflicting_evidence": 0
       },
       "listing_relevant_examples": [],
-      "sample_notice_url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/446/90",
-      "sample_notice_listing_title": "RFQ: Open Doors, Safe Spaces: Housing Stabilization Case Management",
+      "sample_notice_url": "https://www.binghamton-ny.gov/Home/Components/RFP/RFP/448/90",
+      "sample_notice_listing_title": "RFP: Real Property Reassessment Project",
       "sample_notice_listing_scope_category": "not_identified",
       "sample_notice_scope_evidence": "listing_card_unverified",
       "sample_notice_detail_scope_category": "unknown",
@@ -439,7 +442,7 @@
       "sample_notice_status_source": "listing_unverified",
       "sample_notice_unparseable_detail_closing": false,
       "sample_notice_deadline_source": "individual_notice",
-      "sample_notice_deadline": "2027-01-06",
+      "sample_notice_deadline": "2027-03-24",
       "sample_notice_deadline_time": "10:30 AM",
       "sample_notice_deadline_conflict": false,
       "sample_notice_temporal_evidence": "deadline_not_passed_unverified"
@@ -1265,8 +1268,8 @@
     {
       "name": "UPMC Williamsport",
       "official_entrypoint": "https://www.upmc.com/about/supply-chain/inquiries/registration-non-mwdbe",
-      "state": "official_supplier_or_contact_gateway_access_required",
-      "listing_retrieved": true,
+      "state": "listing_robots_policy_unavailable",
+      "listing_retrieved": false,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
@@ -1275,14 +1278,13 @@
       "individual_sample_failures": [],
       "activation_gate": "Official UPMC supplier registration route is available for prospective non-MWDBE suppliers; sourcing invitations/contract notices are not anonymously published here. Require authorized supplier onboarding or a permitted per-notice feed, robots/terms review, individual scope/deadline/status and verified Williamsport-area worksite before activation. Do not assume Pittsburgh-based or systemwide sourcing opportunities are within 2 hours of Elmira.",
       "terms_review": "required; robots allowance alone is not authorization",
-      "direct_monitoring_activated": false,
-      "section_note": "Official supplier/contact gateway, not a verified public individual-solicitation feed; vendor authorization or a separate permitted listing is required"
+      "direct_monitoring_activated": false
     },
     {
       "name": "Corning Incorporated",
       "official_entrypoint": "https://www.corning.com/worldwide/en/sustainability/processes/supply-chain-social-responsibility/supplier-responsibility.html",
-      "state": "listing_robots_policy_unavailable",
-      "listing_retrieved": false,
+      "state": "official_page_reachable_no_procurement_evidence",
+      "listing_retrieved": true,
       "individual_notice_retrieved": false,
       "individual_records_discovered": 0,
       "individual_samples_attempted": 0,
